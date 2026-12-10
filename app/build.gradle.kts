@@ -6,14 +6,14 @@ plugins {
 
 android {
     namespace = "com.example.mathgame"
-    compileSdk = 34
+    compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.mathgame"
+        applicationId = "sharad.kids.math_quest"
         minSdk = 24
-        targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
+        targetSdk = 36
+        versionCode = 4
+        versionName = "1.0.3"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -63,6 +63,9 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
+
+    // Google Mobile Ads SDK
+    implementation("com.google.android.gms:play-services-ads:23.1.0")
 
     // Testing
     testImplementation("junit:junit:4.13.2")

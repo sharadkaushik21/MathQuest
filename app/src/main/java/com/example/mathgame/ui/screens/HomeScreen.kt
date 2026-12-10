@@ -51,6 +51,7 @@ import com.example.mathgame.model.Difficulty
 import com.example.mathgame.model.GameMode
 import com.example.mathgame.model.InputMethod
 import com.example.mathgame.model.MathOperation
+import com.example.mathgame.ui.components.AdBanner
 import com.example.mathgame.ui.theme.AccentFlame
 
 @OptIn(ExperimentalLayoutApi::class)
@@ -314,6 +315,11 @@ fun HomeScreen(
                 )
             }
         }
+
+        Spacer(modifier = Modifier.height(24.dp))
+
+        // AdMob Banner
+        AdBanner()
 
         Spacer(modifier = Modifier.height(28.dp))
     }

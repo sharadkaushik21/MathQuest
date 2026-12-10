@@ -3,6 +3,7 @@ package com.example.mathgame
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.MaterialTheme
@@ -23,6 +24,8 @@ import com.example.mathgame.ui.screens.HomeScreen
 import com.example.mathgame.ui.screens.StatsDialog
 import com.example.mathgame.ui.theme.MathGameTheme
 import com.example.mathgame.ui.viewmodel.MathGameViewModel
+import com.google.android.gms.ads.MobileAds
+import com.google.android.gms.ads.RequestConfiguration
 
 enum class Screen {
     HOME,
@@ -35,6 +38,14 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        
+        // Initialize the Google Mobile Ads SDK and configure test device
+        MobileAds.initialize(this) {}
+        val testDeviceIds = listOf("440E65FF9022190106ED5A9AD166739F") // User's physical device
+        val configuration = RequestConfiguration.Builder().setTestDeviceIds(testDeviceIds).build()
+        MobileAds.setRequestConfiguration(configuration)
+
         setContent {
             MathGameTheme {
                 Surface(
