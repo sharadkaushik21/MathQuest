@@ -12,7 +12,7 @@ android {
         applicationId = "sharad.kids.math_quest"
         minSdk = 24
         targetSdk = 36
-        versionCode = 4
+        versionCode = 3
         versionName = "1.0.3"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
@@ -65,7 +65,7 @@ dependencies {
     implementation("androidx.compose.material:material-icons-extended")
 
     // Google Mobile Ads SDK
-    implementation("com.google.android.gms:play-services-ads:23.1.0")
+    implementation("com.google.android.gms:play-services-ads:23.6.0")
 
     // Testing
     testImplementation("junit:junit:4.13.2")

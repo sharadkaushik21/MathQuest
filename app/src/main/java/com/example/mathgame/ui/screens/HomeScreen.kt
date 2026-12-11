@@ -47,6 +47,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.mathgame.ads.AdConfig
 import com.example.mathgame.model.Difficulty
 import com.example.mathgame.model.GameMode
 import com.example.mathgame.model.InputMethod
@@ -319,7 +320,9 @@ fun HomeScreen(
         Spacer(modifier = Modifier.height(24.dp))
 
         // AdMob Banner
-        AdBanner()
+        if (AdConfig.SHOW_HOME_BANNER) {
+            AdBanner()
+        }
 
         Spacer(modifier = Modifier.height(28.dp))
     }
