@@ -8,7 +8,7 @@ object AdConfig {
     const val SHOW_STATS_BANNER = false
 
     // Environment Switch
-    const val USE_TEST_ADS = true
+    const val USE_TEST_ADS = false
 
     // Ad Unit IDs
     private const val TEST_BANNER_ID = "ca-app-pub-3940256099942544/6300978111"

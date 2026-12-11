@@ -42,7 +42,6 @@ class MainActivity : ComponentActivity() {
         
         // Configure AdMob for child safety and compliance, then initialize
         val configuration = RequestConfiguration.Builder()
-            .setTestDeviceIds(listOf("440E65FF9022190106ED5A9AD166739F")) // User's physical device
             .setTagForChildDirectedTreatment(RequestConfiguration.TAG_FOR_CHILD_DIRECTED_TREATMENT_TRUE)
             .setMaxAdContentRating(RequestConfiguration.MAX_AD_CONTENT_RATING_G)
             .build()
